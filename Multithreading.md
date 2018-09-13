@@ -1,4 +1,3 @@
-### Multithreading
 Multithreading run parallel task on a shared memory space. The advantage of shared memory space is to reduce overhead. This mean both threads can read from the same object without creating a duplicate copy. However precautions have to be taken when writing an object back into memory. Below code is to run `f1(x)` and `f2(x)` in parallel. Both functions read from the same object `arr`.
 ```
 import time
