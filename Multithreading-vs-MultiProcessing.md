@@ -1,9 +1,9 @@
 Multithreading and multiprocessing are used to optimised and parallelised workflow to speed up performance.
 
 ### Rule of thumb
-I/O bound job → multithreading.
-
-CPU bound job →multiprocessing
+I/O bound job → multithreading.<br>
+from 
+CPU bound job →multiprocessing.<br>
 `from multiprocessing import pool`
 ### Multiprocessing
 Multiprocessing run the processes in separated memory space. Therefore memory is allocated to each process when spawn. This is the overhead of multiprocess, and it take longer to spawn as compare to multithread. Modern computer these days should have plenty of RAM to overcome this issue. The below code is to run `f(x)` 10 times, simultaneously. Keep in mind that each process is running independently from each other. Because we have cloned `f(x)` to each memory space.
