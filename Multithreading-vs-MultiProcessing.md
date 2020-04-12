@@ -84,4 +84,4 @@ if __name__=="__main__":
     p.map(f,range(10))
     p.close()
 ```
-Usually, multithreading is used for input and output (I/O) bound processes. For example, waiting from a user input, downloading data from the internet and etc. Basically, we are trying to pass some task to the CPU during the waiting time. Just like how your boss would give you extra work to do while you are being too efficient while your colleague is trying to catch up.
+Usually, multithreading is used for input and output (I/O) bound processes. For example, waiting from a user input, downloading data from the internet and etc. Basically, we are trying to pass some task to the CPU during the idle time.
