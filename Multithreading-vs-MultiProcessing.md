@@ -2,7 +2,7 @@ Multithreading and multiprocessing are used to optimised and parallelised workfl
 
 ### Rule of thumb
 I/O bound job → multithreading.<br>
-`from multiprocessing.dummy import Pool as Threadpool`
+`from multiprocessing.dummy import Pool as Threadpool`<br>
 CPU bound job →multiprocessing.<br>
 `from multiprocessing import pool`
 ### Multiprocessing
