@@ -1,4 +1,3 @@
-Multithreading vs MultiProcessing
 Multithreading and multiprocessing are used to optimised and parallelised workflow to speed up performance.
 
 ### Rule of thumb
